@@ -1,0 +1,28 @@
+{
+	"//": "Copy to .vscode/sftp.json (ignored by git) and fill in host, username, privateKeyPath and the remote paths.",
+	"name": "zapbox.space",
+	"protocol": "sftp",
+	"host": "YOUR_SERVER_IP",
+	"port": 22,
+	"username": "your-ssh-user",
+	"privateKeyPath": "C:\Users\YourUsername\.ssh\id_ed25519",
+	"passphrase": true,
+	"context": "./dist",
+	"uploadOnSave": false,
+	"downloadOnOpen": false,
+	"useTempFile": false,
+	"openSsh": false,
+	"syncOption": {
+		"delete": true,
+		"update": true
+	},
+	"defaultProfile": "backup",
+	"profiles": {
+		"backup": {
+			"remotePath": "/home/backup.zapbox.space/public_html"
+		},
+		"live": {
+			"remotePath": "/home/zapbox.space/public_html"
+		}
+	}
+}
