@@ -1,0 +1,9 @@
+node_modules/
+build/
+dist/
+.react-router/
+# generated from galleries/ by scripts/build-galleries.mjs
+public/galleries/
+src/data/galleries.json
+# contains server credentials
+.vscode/sftp.json
