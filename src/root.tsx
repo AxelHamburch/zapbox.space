@@ -12,7 +12,7 @@ import { siteOrigin } from '@/lib/site-origin.server';
 
 export const links: Route.LinksFunction = () => [
 	{ rel: 'stylesheet', href: stylesheet, precedence: 'default' },
-	{ rel: 'icon', href: '/favicon.png', type: 'image/png', sizes: '32x32' },
+	{ rel: 'icon', href: '/favicon.png', type: 'image/png', sizes: '48x48' },
 ];
 
 /** Publishes the site's public origin, which `seo()` reads to build canonical and `og:url` tags. */
