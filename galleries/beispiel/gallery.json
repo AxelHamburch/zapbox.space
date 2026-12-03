@@ -1,0 +1,9 @@
+{
+	"title": { "de": "Beispiel-Galerie", "en": "Example gallery" },
+	"description": {
+		"de": "Testgalerie mit Bildern der ZapBox Quattro. Ordner galleries/beispiel/ löschen, sobald echte Galerien da sind.",
+		"en": "Test gallery with pictures of the ZapBox Quattro."
+	},
+	"cover": "01-quattro.webp",
+	"order": 10
+}

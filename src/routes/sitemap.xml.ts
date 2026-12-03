@@ -1,5 +1,6 @@
 import type { Route } from './+types/sitemap.xml';
 import { siteOrigin } from '@/lib/site-origin.server';
+import { galleries, galleryPath } from '@/lib/galleries';
 
 type SitemapEntry = {
 	path: string;
@@ -15,6 +16,8 @@ const STATIC_PATHS = [
 	'/de/kontakte/',
 	'/de/impressum/',
 	'/de/datenschutz/',
+	'/gallery/',
+	'/de/galerie/',
 ];
 
 function escapeXml(value: string): string {
@@ -52,7 +55,10 @@ function serializeSitemap(origin: string, entries: SitemapEntry[]): string {
  * again in the same change that removes the collection.
  */
 async function getDynamicEntries(): Promise<SitemapEntry[]> {
-	return [];
+	return galleries.flatMap(({ slug }) => [
+		{ path: galleryPath('en', slug) },
+		{ path: galleryPath('de', slug) },
+	]);
 }
 
 export async function loader({ request }: Route.LoaderArgs) {

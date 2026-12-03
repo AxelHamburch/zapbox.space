@@ -9,7 +9,7 @@ const swipePower = (offset, velocity) => {
   return Math.abs(offset) * velocity;
 };
 
-const GalleryModal = ({ isOpen, onClose, images, currentIndex, setCurrentIndex, title }) => {
+const GalleryModal = ({ isOpen, onClose, images, thumbs, currentIndex, setCurrentIndex, title }) => {
   // Lock body scroll
   useEffect(() => {
     if (isOpen) {
@@ -146,7 +146,7 @@ const GalleryModal = ({ isOpen, onClose, images, currentIndex, setCurrentIndex, 
               {/* Thumbnails */}
               <div className="w-full z-50 h-auto mt-4 md:mt-6 flex-shrink-0">
                   <ThumbnailStrip 
-                    images={images} 
+                    images={thumbs ?? images} 
                     currentIndex={currentIndex} 
                     onSelect={setCurrentIndex} 
                   />

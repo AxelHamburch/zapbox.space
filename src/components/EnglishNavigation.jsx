@@ -10,6 +10,7 @@ const EnglishNavigation = ({ activeTab, setActiveTab }) => {
     { id: 'info', label: 'Info', path: '/' },
     { id: 'products', label: 'Portfolio', path: '/#portfolio' },
     { id: 'application', label: 'Applications', path: '/#application' },
+    { id: 'gallery', label: 'Gallery', path: '/gallery/' },
     { id: 'contact', label: 'Contact', path: '/contact' }
   ];
 
