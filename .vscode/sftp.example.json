@@ -1,11 +1,10 @@
 {
-	"//": "Copy to .vscode/sftp.json (ignored by git) and fill in host, username, privateKeyPath and the remote paths.",
+	"//": "Copy to .vscode/sftp.json (ignored by git). Fill in host, port, key path, and per profile the CyberPanel website user (owner of public_html, see: sudo stat -c %U <path>).",
 	"name": "zapbox.space",
 	"protocol": "sftp",
 	"host": "YOUR_SERVER_IP",
 	"port": 22,
-	"username": "your-ssh-user",
-	"privateKeyPath": "C:\Users\YourUsername\.ssh\id_ed25519",
+	"privateKeyPath": "C:\\Users\\YourUsername\\.ssh\\id_rsa",
 	"passphrase": true,
 	"context": "./dist",
 	"uploadOnSave": false,
@@ -19,9 +18,11 @@
 	"defaultProfile": "backup",
 	"profiles": {
 		"backup": {
+			"username": "website-user-of-backup",
 			"remotePath": "/home/backup.zapbox.space/public_html"
 		},
 		"live": {
+			"username": "website-user-of-live",
 			"remotePath": "/home/zapbox.space/public_html"
 		}
 	}
