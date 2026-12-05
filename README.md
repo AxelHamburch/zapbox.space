@@ -57,8 +57,9 @@ VS Code via SFTP there is a template in `.vscode/sftp.example.json`. Copy it to
 
 ## License
 
-The source code is released under the [MIT License](LICENSE).
+The contents of this repository are released under the [MIT License](LICENSE).
 
-The license does not cover the photos and graphics (`public/images/`, `public/favicon.png`,
-the photos in `galleries/`), the ZapBox name and logo, or the imprint and privacy policy
-texts. Please replace them with your own if you reuse the code.
+This includes the photos and graphics.
+
+The license does **not** cover the ZapBox name and logo (including `public/favicon.png`) or the
+imprint and privacy policy texts. Please replace them with your own if you reuse the code.

@@ -8,7 +8,7 @@ const Features = ({ language }) => {
       title: 'Die ZapBox Familie',
       subtitle: 'Das aktuelle Portfolio',
       tDisplayTitle: 'ZapBox T-Display-S3',
-      tDisplayDesc: 'Various ZapBox models with a 1.9" display. Compact with a practical display and buttons. Optionally available with an LED button, NFC modules, or an I/O expander.',
+      tDisplayDesc: 'Verschiedene ZapBox-Modelle mit 1,9"-Display. Kompakt, mit praktischer Anzeige und Tasten. Optional mit LED-Button, NFC-Modulen oder I/O-Expander.',
       headlessTitle: 'ZapBox Headless',
       headlessDesc: 'The minimalist version with LED feedback. Optionally expandable with NFC modules.',
       touchTitle: 'ZapBox Touch 3.5',
@@ -16,11 +16,11 @@ const Features = ({ language }) => {
       
       // Technical features
       microTitle: 'ESP32 Mikrocontroller',
-      microDesc: 'Bewährte Technik die kostengünstig, funktional und erweiterbar ist. In Kombination mit Lightning und entsprechender Hardware: Die Zukunft',
+      microDesc: 'Bewährte Technik, die kostengünstig, funktional und erweiterbar ist. In Kombination mit Lightning und entsprechender Hardware: Die Zukunft',
       appTitle: 'Anwendungen',
       appDesc: 'Unbegrenzt. Du entscheidest was, wie und wo geschaltet wird. Aus dem fernen Übersee per Webcam, vor Ort am Automaten, auf dem Hof die Schranke,..',
       connTitle: 'Anschlussoptionen',
-      connDesc: 'Einfache Versorgung per USB-C und variable Ausgangsoptionen. Vom einfacher USB-Schaltausgang bis zum 30 A Leistungsklemmen.',
+      connDesc: 'Einfache Versorgung per USB-C und variable Ausgangsoptionen. Vom einfachen USB-Schaltausgang bis zu 30 A Leistungsklemmen.',
       displayTitle: 'Display-Informationen',
       displayDesc: 'Farbiges LCD-Display zeigt Produktinformationen, Status- und Verbindungsinformationen in Echtzeit.'
     },

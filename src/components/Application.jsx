@@ -9,7 +9,7 @@ const Application = ({ language }) => {
       subtitle: 'ZapBox eröffnet neue Möglichkeiten für Lightning-basierte Zahlungen',
       underConstruction: '🚧 Dieser Bereich befindet sich noch im Aufbau. Weitere Inhalte folgen in Kürze!',
       lightboxPreview: 'Habe eine Vorschau - Lightbox Galerien',
-      lightboxLink: 'Lightbox Gallerie',
+      lightboxLink: 'Lightbox Galerie',
       retail: 'Einzelhandel',
       retailDesc: 'Automatische Produktausgabe bei Lightning-Zahlung. Perfekt für Automaten und Point-of-Sale Systeme.',
       iot: 'IoT & Smart Home',

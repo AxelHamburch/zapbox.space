@@ -63,8 +63,8 @@ const Hero = ({ language }) => {
       specs: 'Technische Spezifikationen',
       tooltips: {
         lightning: 'Ein "Second-Layer"-Zahlungsprotokoll, das auf der Bitcoin-Blockchain aufbaut. Es dient dazu, Bitcoin (BTC) schneller, günstiger und skalierbarer zu machen.',
-        opensource: 'Der Quellcode, der Schaltplan, die Gehäusezeichnungen und die 3D-Druckdateien sind öffentlich auf GitHub. Jeder darf es nutzen, verändert oder weiterverbreitet.',
-        sovereign: 'Frei von Intermediäre, Zwischenhändler oder Erlaubnisanforderungen. Seine nicht nur deine eigenen Bank, sei deine eigener Technologie-Hub.'
+        opensource: 'Der Quellcode, der Schaltplan, die Gehäusezeichnungen und die 3D-Druckdateien sind öffentlich auf GitHub. Jeder darf es nutzen, verändern oder weiterverbreiten.',
+        sovereign: 'Frei von Intermediären, Zwischenhändlern oder Erlaubnisanforderungen. Sei nicht nur deine eigene Bank, sei dein eigener Technologie-Hub.'
       }
     },
     en: {
